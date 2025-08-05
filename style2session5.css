@@ -1,0 +1,18 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+li{
+    background-color: rgba(105, 105, 105, 0.45);
+    color:white;
+    width:300px;
+    margin-left: 4px;
+    margin-top: 4px;
+    padding:5px
+}
+li::first-letter{
+    margin-left: 4px;
+}
+li:hover{
+    background-color:grey
